@@ -100,7 +100,7 @@ Modern AI agent tests with fake task worlds and fake traps are mostly recent wor
 
 ## Tutorial: how to build synthetic drilling data
 
-I used a free online AI chat bot (for instance ChatGPT, Gemini) to build fake drilling data. The full chat sits on GitHub **here**. Below is a short guide from that chat.
+I used a free online AI chat bot (for instance ChatGPT, Gemini) to build fake drilling data. The full chat sits on GitHub [here](https://github.com/sebastien-lenard/seb-articles/blob/main/docs/supp/0020_synthetic_data/0020_synthetic_data_ai_conversation.md). Below is a short guide from that chat.
 
 ### 1. State why you need fake data.
 
@@ -273,15 +273,3 @@ When the chart shows up, depth runs down the side because real drills dig down i
 As we can see here, working with AI bots in knowledge work is not easy. Workers not only need to be **expert users, or users expert in their field**, they also need to be good teachers. They need to be **used to training and mentoring juniors and interns**, making sure instructions to the bot are fully **explicit** so that it doesn't make hidden guesses that you aren't aware of.
 
 *Thanks to Ricardo de Oliveira for his review, comments, and insights.*
-
-
-
-
-
-
-
-
-
-
-
-
