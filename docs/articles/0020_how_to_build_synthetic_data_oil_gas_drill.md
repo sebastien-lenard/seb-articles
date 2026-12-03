@@ -10,7 +10,9 @@ In the first part of this guide, I'll break down what synthetic data is and how 
 
 Ricardo de Oliveira’s personal insight: *“If you’re not sure how to start, remember this: when you're talking to the AI and don't know the exact terms for the synthetic data you need, just explain it in your own words. The AI is smart enough to understand what you mean and build it.”*
 
-## Why do you need synthetic data when testing AI?
+---
+
+## I. Why do you need synthetic data when testing AI?
 
 ### What is synthetic data?
 
@@ -19,6 +21,8 @@ Synthetic data is fake data built for testing or modeling purposes. Researchers 
 Consider nuclear weapon research at Los Alamos in the 1940s and the development of the Monte Carlo method for neutrons. Scientists needed to test how neutrons move in nuclear reactions. Real tests were hard and risky. They made fake random numbers on early computers to run simulated paths instead. Those fake numbers acted as synthetic data for the math.
 
 Another example is the US Survey of Consumer Finances in 1998. Rich people in that survey could be guessed from high money numbers. The Federal Reserve replaced high-risk money values with model-made values that kept the math patterns. That kept real people private while still letting researchers study wealth.
+
+---
 
 ### How is synthetic data made and checked? 
 
@@ -29,6 +33,8 @@ For this, a tool picks age and biological sex using real group rates. Next, it s
 Fake data doesn't mean unreliable data. Teams check if the fake data tells the truth. They compare group patterns, like age splits or disease rates, against real health reports. They also train a tool on fake records and test it on real records to see if the lessons still hold up. In one Synthea study, age splits and screening rates matched well, yet 30-day death rates after severe lung flare-ups came out far too low. That check showed where the fake data still missed real life.
 
 How to keep fake records from leaking real clues? Rare traits or strict rules can point back toward a real person if a model copies real cases too closely. Teams cut that risk by adding noise (small random shifts to numbers) to hide exact links. They also merge rare traits into wider groups and test if a tool can guess who was in the real set.
+
+---
 
 ### Why can synthetic data still miss the truth?
 
@@ -41,6 +47,8 @@ Real data can drift: when real life shifts after the fake data was made. Fake sh
 Links between fake data fields can be broken. Suppose fake gym logs pick age, weight, and run pace on their own instead of linking them. You might get a fake 70-year-old running a five-minute mile. Every single number looks fine on its own, yet the pair makes no sense together.
 
 Models can collapse: when a model trains on fake output from prior runs and slowly loses real-world variety. Picture a team that makes fake voice or text data, trains a new tool on it, then makes more fake data from that tool. Each round trims off odd edge cases and pulls results toward a narrow average.
+
+---
 
 ### Where is synthetic data used?
 
@@ -55,6 +63,8 @@ In retail and supply chains, planners make fake busy days or stock delays. Store
 In self-driving and robotics, engineers build fake street scenes with rain, glare, or sudden turns. That lets cars and warehouse bots practice risky events safely.
 
 In customer support and voice tools, teams create fake chat logs or speech clips in different accents to test if a help bot handles odd phrasing.
+
+---
 
 ### Why is synthetic data a must in AI agent design and testing?
 
@@ -88,6 +98,8 @@ Another example: a sneaky note hidden inside a fake email. An agent might read a
 
 Fake data also lets builders push edge limits on purpose. They can make fake orders with minus items, huge amounts, or odd times. Those fake cases show where an agent makes a wild move before real buyers hit those spots.
 
+---
+
 ### Using synthetic data to test agents is not new
 
 Modern AI agents that pick tools and run multi-step tasks are quite new.
@@ -98,9 +110,13 @@ Another root is self-driving car sims from Google and Waymo in the 2010s. Those 
 
 Modern AI agent tests with fake task worlds and fake traps are mostly recent work from the last few years. Benchmark teams often keep exact agent test data private.
 
-## Tutorial: how to build synthetic drilling data
+---
+
+## II. Tutorial: how to build synthetic drilling data
 
 I used a free online AI chat bot (for instance ChatGPT, Gemini) to build fake drilling data. The full chat sits on GitHub [here](https://github.com/sebastien-lenard/seb-articles/blob/main/docs/supp/0020_synthetic_data/0020_synthetic_data_ai_conversation.md). Below is a short guide from that chat.
+
+---
 
 ### 1. State why you need fake data.
 
@@ -111,6 +127,8 @@ Each day, this agent will read an Excel file supplied by the drilling contractor
 My work contract has a non-disclosure clause. My risk here is not the leak of drilling data, since Alberta posts drill data in public view (except for some data that can stay private for one year after work ends). Rather, I want to keep competitors from spotting that I work for Prairie Ridge Ltd. Real data could give that away.
 
 With this in mind, **I'll make sure I never give any identifying data to the web AI chat bot**.
+
+---
 
 ### 2. State the context of the data.
 
@@ -124,6 +142,7 @@ which formation is still very productive and has a lot of small oil and gas comp
 
 The bot names four rock formations (layers): Cardium, Clearwater, Manville, and Belly. It adds facts to back up each pick. If I had to write a scientific report, I'd check those names and numbers before I trust them. Still, the reply looks good enough to move on to building of fake data.
 
+---
 
 ### 3. Select the formation and invent the wells.
 
@@ -158,7 +177,7 @@ So, in 2 prompts, I hit 2 flaws of AI chat bots:
 
 Fortunately, these slips won't hurt the testing of my reporting agent. But they would hurt my credibility if they were included in a public report.
 
-
+---
 
 ### 4. Design the excel file
 
@@ -185,6 +204,7 @@ Without specific hints, the bot will decide for you. It might pick one flat spee
 
 The bot sends a long reply and the sheet design looks fine enough to be used.
 
+---
 
 ### 5. Building the fake data for one well
 
@@ -209,6 +229,8 @@ AI Bots can sometimes stop early or drop rules. We call this **AI laziness** (do
 
 Of course, the bot still stays very vague about why we should stop to cement the top casing (expert blind spot). So I ask follow-up questions.
 
+---
+
 ### 6. Building data for the other wells
 
 ```
@@ -231,6 +253,7 @@ The bot adds a key point:
 
 This shows another **expert blind spot**. When I asked *"I was imagining having 7 days of measurements, every hour, 24/24"* earlier, the bot should have shared this fact right away because a new learner needs it.
 
+---
 
 ### 7. Changing the content of the synthetic data file
 
@@ -254,6 +277,8 @@ The bot gives the formulas.
 
 Next, I move two drill start dates earlier. Although that shift barely changes the fake data, I pick up a useful fact on Alberta drill timing when cold weather affects rigs. Fall brings more work because frozen ground supports heavy gear better than soft spring mud.
 
+---
+
 ### 8. Checking file content
 
 After I finish filling out the synthetic data Excel file, I ask the bot to check it:
@@ -273,3 +298,4 @@ When the chart shows up, depth runs down the side because real drills dig down i
 As we can see here, working with AI bots in knowledge work is not easy. Workers not only need to be **expert users, or users expert in their field**, they also need to be good teachers. They need to be **used to training and mentoring juniors and interns**, making sure instructions to the bot are fully **explicit** so that it doesn't make hidden guesses that you aren't aware of.
 
 *Thanks to Ricardo de Oliveira for his review, comments, and insights.*
+*Thanks to the anonymous geologist whose conversations with me inspired this article.*
