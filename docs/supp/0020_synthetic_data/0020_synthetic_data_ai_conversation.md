@@ -672,5 +672,5 @@ Want me to fix the 5-hour overlap on Well 5 and return a cleaned .xlsx file?
 
 ---
 
-My updated file: (PrairieRidge_01-14-048-08W5_MWD_DepthTime_2026-11-24.xlsx)[./PrairieRidge_01-14-048-08W5_MWD_DepthTime_2026-11-24.xlsx]
+My updated file: [PrairieRidge_01-14-048-08W5_MWD_DepthTime_2026-11-24.xlsx](./PrairieRidge_01-14-048-08W5_MWD_DepthTime_2026-11-24.xlsx)
 
