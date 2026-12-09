@@ -2,7 +2,7 @@
 <!-- SPDX-FileCopyrightText: Copyright (C) 2026 Sebastien Lenard <sebastien.lenard@gmail.com> and Contributors -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
-# Writing 🧠: can you afford this luxury in the age of AI?
+# Writing ??: can you afford this luxury in the age of AI?
 
 Writing empowers critical thinking, which is vital when you use AI. But writing is threatened.
 
