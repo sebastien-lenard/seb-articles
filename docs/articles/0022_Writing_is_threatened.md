@@ -1,8 +1,9 @@
-<!-- docs/articles/0020_how_to_build_synthetic_data_oil_gas_drill.md -->
+<!-- docs/articles/0022_Writing_is_threatened.md -->
 <!-- SPDX-FileCopyrightText: Copyright (C) 2026 Sebastien Lenard <sebastien.lenard@gmail.com> and Contributors -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Published: Dec 9, 2026 -->
 
-# Writing ??: can you afford this luxury in the age of AI?
+# Writing 🧠: can you afford this luxury in the age of AI?
 
 Writing empowers critical thinking, which is vital when you use AI. But writing is threatened.
 

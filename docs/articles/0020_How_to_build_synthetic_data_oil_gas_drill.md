@@ -1,6 +1,7 @@
-<!-- docs/articles/0020_how_to_build_synthetic_data_oil_gas_drill.md -->
+<!-- docs/articles/0020_How_to_build_synthetic_data_oil_gas_drill.md -->
 <!-- SPDX-FileCopyrightText: Copyright (C) 2026 Sebastien Lenard <sebastien.lenard@gmail.com> and Contributors -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Published: Dec 3, 2026 -->
 
 # How to build synthetic data: a tutorial for an oil and gas drill reporting AI agent
 

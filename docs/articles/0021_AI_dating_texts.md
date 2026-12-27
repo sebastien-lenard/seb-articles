@@ -1,6 +1,7 @@
 <!-- docs/articles/0020_how_to_build_synthetic_data_oil_gas_drill.md -->
 <!-- SPDX-FileCopyrightText: Copyright (C) 2026 Sebastien Lenard <sebastien.lenard@gmail.com> and Contributors -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Published: Dec 4, 2026 -->
 
 # Dating 💞: Want AI to write texts to your date? DON'T.
 
