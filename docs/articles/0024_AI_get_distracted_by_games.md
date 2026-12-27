@@ -22,7 +22,7 @@ Of course, state-sponsored cybercrime has far more resources to keep hacking AI 
 Tracebit planted games like Tetris inside an AWS environment to distract AI agents. The reward? A fake high-level admin access key if they could win. As agents scanned the cloud environment, they found a link to get that key. But this link pointed to the game server. As agents wrote code and built bots to handle the game controls, they forgot their task to breach the cloud and wasted time playing. Most AI models fell into the trap.
 
 Links:
-Tracebit report: https://tracebit.com/blog/agents-play-games
-Article by R. Booth published in the Guardian: https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong
-A short video by @abvcreative Anton Biletskyi-Volokh explaining the concept: https://www.youtube.com/watch?v=7sYCNyu1LBE
+- Tracebit report: https://tracebit.com/blog/agents-play-games
+- Article by R. Booth published in the Guardian: https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong
+- A short video by @abvcreative Anton Biletskyi-Volokh explaining the concept: https://www.youtube.com/watch?v=7sYCNyu1LBE
 
